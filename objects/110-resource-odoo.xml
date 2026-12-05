@@ -64,6 +64,7 @@
             <attribute>
                 <ref>ri:login</ref>
                 <displayName>Identifiant Odoo</displayName>
+                <secondaryIdentifier>true</secondaryIdentifier>
                 <outbound>
                     <name>email-vers-login</name>
                     <strength>strong</strength>
